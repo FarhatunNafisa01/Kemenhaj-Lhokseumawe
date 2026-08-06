@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-kabah-black: #0d0d0d;         /* hitam kiswah utama */
+  --color-kabah-charcoal: #1a1a1a;      /* hitam sedikit lebih terang, utk gradient */
+  --color-kabah-charcoal-light: #2a2822;/* transisi ke gold */
+  --color-kabah-gold: #b8860b;          /* kuning kecoklatan / emas sulaman */
+  --color-kabah-gold-light: #d4af37;    /* gold terang, utk hover */
+  --color-kabah-gold-dark: #8b6914;     /* gold gelap, utk teks di atas putih */
+  --color-kabah-cream: #f7f1e0;         /* krem lembut utk background/teks di atas hitam */
+}

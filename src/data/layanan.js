@@ -1,12 +1,18 @@
 import hero1 from "../assets/Haji-reguler.jpeg";
-import hero2 from "../assets/pendaftaran.jpeg";
-import hero3 from "../assets/permohonan.jpeg";
+import hero2 from "../assets/pendaftaran.png";
+import hero3 from "../assets/permohonan.png";
+import hero4 from "../assets/haji-elektronik.png";
+import hero5 from "../assets/pembatalan-ekonomi.png";
+import hero6 from "../assets/pembatalan-meninggal.png";
+import hero7 from "../assets/pembatalan-sakit.png";
+import hero8 from "../assets/pelimpahan-sakit.png";
+import hero9 from "../assets/pelimpahan-meninggal.png";
 
 export const LAYANAN = [
   {
     id: "haji-reguler",
-    nama: "Pendaftaran Haji Reguler",
-    gambar: hero1, // ← tambahin ini
+    nama: "Pendaftaran Haji Reguler melalui Layanan Kantor",
+    gambar: hero1,
     deskripsi: "Layanan pendaftaran bagi calon jamaah haji reguler yang baru pertama kali mendaftar.",
     persyaratan: [
       "Minimal berusia 12 tahun",
@@ -27,9 +33,158 @@ export const LAYANAN = [
     produk: "Surat Pendaftaran Haji (SPH) & Nomor Porsi",
   },
   {
+    id: "haji-reguler-elektronik",
+    nama: "Pendaftaran Haji Reguler melalui Layanan Elektronik",
+    gambar: hero4,
+    deskripsi: "Layanan pendaftaran haji reguler secara elektronik/online bagi calon jamaah yang telah memiliki tabungan haji dan ingin mendaftar tanpa datang langsung ke kantor untuk sebagian tahapan.",
+    persyaratan: [
+      "Minimal berusia 12 tahun",
+      "Fotocopy KTP (KIA bagi yang belum memiliki KTP)",
+      "Fotocopy Akte Kelahiran / Buku Nikah / Ijazah",
+      "Fotocopy Kartu Keluarga",
+      "Fotocopy Buku tabungan haji atas nama yang bersangkutan",
+      "Akun aktif pada aplikasi/laman layanan elektronik haji",
+      "Alamat email dan nomor telepon aktif",
+    ],
+    prosedur: [
+      "Membuka rekening tabungan haji di bank penerima setoran",
+      "Membuat akun dan mengisi formulir pendaftaran pada aplikasi/laman layanan elektronik",
+      "Mengunggah dokumen persyaratan secara elektronik",
+      "Petugas memverifikasi berkas yang diunggah",
+      "Jemaah datang ke kantor layanan untuk verifikasi data dan foto biometrik",
+      "Surat Pendaftaran Haji (SPH) diterbitkan dan nomor porsi keluar",
+    ],
+    waktu: "1 (satu) hari kerja",
+    biaya: "Gratis, tidak dipungut biaya",
+    produk: "Surat Pendaftaran Haji (SPH) & Nomor Porsi",
+  },
+  {
+    id: "pembatalan-ekonomi",
+    nama: "Pembatalan Nomor Porsi Haji Reguler Faktor Ekonomi",
+    gambar: hero5,
+    deskripsi: "Layanan pembatalan nomor porsi haji reguler yang diajukan oleh jemaah karena alasan/kendala ekonomi.",
+    persyaratan: [
+      "Surat permohonan pembatalan bermeterai cukup",
+      "Fotocopy KTP dan Kartu Keluarga",
+      "Bukti Setoran Awal (BPIH) asli",
+      "Buku tabungan haji asli",
+      "Surat Pendaftaran Haji (SPH) asli",
+      "Surat pernyataan alasan pembatalan karena faktor ekonomi",
+    ],
+    prosedur: [
+      "Pemohon datang ke kantor layanan membawa dokumen persyaratan",
+      "Petugas menerima dan memeriksa kelengkapan berkas",
+      "Verifikasi data nomor porsi pada sistem",
+      "Permohonan pembatalan diproses dan disetujui",
+      "Surat Keputusan Pembatalan diterbitkan dan diteruskan ke bank untuk pencairan setoran",
+    ],
+    waktu: "3 (tiga) hari kerja",
+    biaya: "Gratis, tidak dipungut biaya",
+    produk: "Surat Keputusan Pembatalan Nomor Porsi",
+  },
+  {
+    id: "pembatalan-meninggal",
+    nama: "Pembatalan Nomor Porsi Haji Reguler Jemaah Meninggal Dunia",
+    gambar: hero6,
+    deskripsi: "Layanan pembatalan nomor porsi haji reguler bagi jemaah yang telah meninggal dunia, diajukan oleh ahli waris.",
+    persyaratan: [
+      "Surat permohonan pembatalan dari ahli waris bermeterai cukup",
+      "Fotocopy KTP ahli waris dan Kartu Keluarga",
+      "Surat Keterangan Kematian dari pejabat berwenang",
+      "Bukti Setoran Awal (BPIH) asli",
+      "Buku tabungan haji asli",
+      "Surat Pendaftaran Haji (SPH) asli",
+      "Surat keterangan ahli waris",
+    ],
+    prosedur: [
+      "Ahli waris datang ke kantor layanan membawa dokumen persyaratan",
+      "Petugas menerima dan memeriksa kelengkapan berkas",
+      "Verifikasi data nomor porsi dan status jemaah pada sistem",
+      "Permohonan pembatalan diproses",
+      "Surat Keputusan Pembatalan diterbitkan dan diteruskan ke bank untuk pencairan setoran kepada ahli waris",
+    ],
+    waktu: "3 (tiga) hari kerja",
+    biaya: "Gratis, tidak dipungut biaya",
+    produk: "Surat Keputusan Pembatalan Nomor Porsi",
+  },
+  {
+    id: "pembatalan-sakit",
+    nama: "Pembatalan Nomor Porsi Haji Reguler Jemaah Sakit",
+    gambar: hero7,
+    deskripsi: "Layanan pembatalan nomor porsi haji reguler bagi jemaah yang mengalami sakit sehingga tidak dapat melanjutkan proses ibadah haji.",
+    persyaratan: [
+      "Surat permohonan pembatalan bermeterai cukup",
+      "Fotocopy KTP dan Kartu Keluarga",
+      "Surat keterangan sakit dari dokter/rumah sakit",
+      "Bukti Setoran Awal (BPIH) asli",
+      "Buku tabungan haji asli",
+      "Surat Pendaftaran Haji (SPH) asli",
+    ],
+    prosedur: [
+      "Pemohon atau keluarga datang ke kantor layanan membawa dokumen persyaratan",
+      "Petugas menerima dan memeriksa kelengkapan berkas",
+      "Verifikasi data nomor porsi dan surat keterangan sakit",
+      "Permohonan pembatalan diproses",
+      "Surat Keputusan Pembatalan diterbitkan dan diteruskan ke bank untuk pencairan setoran",
+    ],
+    waktu: "3 (tiga) hari kerja",
+    biaya: "Gratis, tidak dipungut biaya",
+    produk: "Surat Keputusan Pembatalan Nomor Porsi",
+  },
+  {
+    id: "pelimpahan-sakit-permanen",
+    nama: "Pelimpahan Nomor Porsi Haji Reguler Jemaah Sakit Permanen",
+    gambar: hero8,
+    deskripsi: "Layanan pelimpahan nomor porsi haji reguler bagi jemaah yang mengalami sakit permanen sehingga tidak mampu menunaikan ibadah haji, dilimpahkan kepada ahli waris/keluarga.",
+    persyaratan: [
+      "Surat permohonan pelimpahan bermeterai cukup",
+      "Fotocopy KTP dan Kartu Keluarga jemaah serta penerima pelimpahan",
+      "Surat keterangan sakit permanen dari dokter/rumah sakit yang berwenang",
+      "Bukti Setoran Awal (BPIH) asli",
+      "Buku tabungan haji asli",
+      "Surat Pendaftaran Haji (SPH) asli",
+      "Surat pernyataan hubungan keluarga (akta kelahiran/buku nikah/kartu keluarga) yang dilegalisir",
+    ],
+    prosedur: [
+      "Pemohon datang ke kantor layanan membawa dokumen persyaratan",
+      "Petugas menerima dan memeriksa kelengkapan berkas",
+      "Verifikasi data nomor porsi, surat keterangan sakit, dan hubungan keluarga",
+      "Permohonan pelimpahan diproses",
+      "Surat Keputusan Pelimpahan Nomor Porsi diterbitkan atas nama penerima pelimpahan",
+    ],
+    waktu: "3 (tiga) hari kerja",
+    biaya: "Gratis, tidak dipungut biaya",
+    produk: "Surat Keputusan Pelimpahan Nomor Porsi",
+  },
+  {
+    id: "pelimpahan-meninggal",
+    nama: "Pelimpahan Nomor Porsi Haji Reguler Jemaah Meninggal Dunia",
+    gambar: hero9,
+    deskripsi: "Layanan pelimpahan nomor porsi haji reguler bagi jemaah yang telah meninggal dunia, dilimpahkan kepada ahli waris/keluarga sesuai ketentuan.",
+    persyaratan: [
+      "Surat permohonan pelimpahan bermeterai cukup",
+      "Fotocopy KTP dan Kartu Keluarga jemaah serta penerima pelimpahan",
+      "Surat Keterangan Kematian dari pejabat berwenang",
+      "Bukti Setoran Awal (BPIH) asli",
+      "Buku tabungan haji asli",
+      "Surat Pendaftaran Haji (SPH) asli",
+      "Surat keterangan ahli waris dan hubungan keluarga yang dilegalisir",
+    ],
+    prosedur: [
+      "Ahli waris datang ke kantor layanan membawa dokumen persyaratan",
+      "Petugas menerima dan memeriksa kelengkapan berkas",
+      "Verifikasi data nomor porsi, surat kematian, dan hubungan keluarga",
+      "Permohonan pelimpahan diproses",
+      "Surat Keputusan Pelimpahan Nomor Porsi diterbitkan atas nama penerima pelimpahan",
+    ],
+    waktu: "3 (tiga) hari kerja",
+    biaya: "Gratis, tidak dipungut biaya",
+    produk: "Surat Keputusan Pelimpahan Nomor Porsi",
+  },
+  {
     id: "gabung-mahram",
     nama: "Permohonan Penggabungan Mahram dan Pendamping Lansia",
-    gambar: hero3, // ← tambahin ini
+    gambar: hero3,
     deskripsi: "Kami berkomitmen memberikan pelayanan yang cepat, mudah, transparan, dan profesional sesuai standar yang telah ditetapkan.",
     persyaratanGrup: [
       {
@@ -68,7 +223,7 @@ export const LAYANAN = [
   {
     id: "umrah",
     nama: "Pendaftaran Umrah",
-    gambar: hero2, // ← tambahin ini
+    gambar: hero2,
     deskripsi: "Layanan informasi dan verifikasi dokumen bagi calon jamaah umrah.",
     persyaratan: [
       "Paspor aktif minimal 8 bulan sebelum keberangkatan",
